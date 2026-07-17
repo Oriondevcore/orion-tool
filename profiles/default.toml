@@ -1,0 +1,14 @@
+name = "Default Mode"
+description = "Restore normal operation"
+
+[kill_processes]
+windows = []
+linux = []
+
+[services_stop]
+windows = []
+linux = []
+
+[memory]
+clear_cache = false
+min_free_gb = 1

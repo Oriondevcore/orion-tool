@@ -1,0 +1,14 @@
+name = "DJ Mode"
+description = "Strip everything except DJ software + audio drivers"
+
+[kill_processes]
+windows = ["Spotify.exe", "Slack.exe", "Teams.exe", "Steam.exe", "chrome.exe", "firefox.exe", "Discord.exe", "OneDrive.exe", "outlook.exe"]
+linux = ["spotify", "slack", "steam", "chrome", "firefox", "discord", "thunderbird"]
+
+[services_stop]
+windows = ["wuauserv", "sysmain", "WSearch", "DPS"]
+linux = []
+
+[memory]
+clear_cache = true
+min_free_gb = 4

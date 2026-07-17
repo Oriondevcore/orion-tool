@@ -1,0 +1,14 @@
+name = "Dev Mode"
+description = "Keep dev tools, kill distractions"
+
+[kill_processes]
+windows = ["Spotify.exe", "Steam.exe", "Discord.exe", "OneDrive.exe"]
+linux = ["spotify", "steam", "discord"]
+
+[services_stop]
+windows = ["sysmain", "WSearch"]
+linux = []
+
+[memory]
+clear_cache = false
+min_free_gb = 2

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "orion-tool"
+version = "0.1.0"
+description = "System cleaner, file organizer, and profile switcher"
+authors = [{ name = "Orion Dev Core" }]
+license = { text = "MIT" }
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.0",
+    "rich>=13.0",
+    "toml>=0.10",
+]
+
+[project.scripts]
+orion = "orion.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["orion"]

@@ -1,0 +1,14 @@
+name = "Gaming Mode"
+description = "Max FPS — kill everything non-essential"
+
+[kill_processes]
+windows = ["Spotify.exe", "Slack.exe", "Teams.exe", "chrome.exe", "firefox.exe", "Discord.exe", "OneDrive.exe", "outlook.exe", "SearchIndexer.exe"]
+linux = ["spotify", "slack", "chrome", "firefox", "discord"]
+
+[services_stop]
+windows = ["wuauserv", "sysmain", "WSearch", "DPS", "DiagTrack"]
+linux = []
+
+[memory]
+clear_cache = true
+min_free_gb = 6
